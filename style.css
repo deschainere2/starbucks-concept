@@ -52,7 +52,7 @@ nav [aria-current]::after { content:""; position:absolute; height:3px; border-ra
 .headline { grid-row:1; align-self:end }
 .eyebrow { font-size:.855rem; font-weight:720; letter-spacing:.155em; text-transform:uppercase; color:var(--green); gap:.72rem }
 .eyebrow .icon { width:1.8rem; height:1.8rem; stroke-width:2.35 }
-h1 { margin:.19em 0 0 -.046em; font-weight:860; font-size:clamp(4.5rem,min(8.65vw,14.4vh),8.35rem); letter-spacing:-.068em; line-height:.97 }
+h1 { margin:.19em 0 0 -.046em; font-weight:840; font-size:clamp(4.5rem,min(8.65vw,14.4vh),8.35rem); letter-spacing:-.037em; line-height:.97 }
 #line1 { display:block }
 [data-flavour="caramel"] #line1 { font-size:.65em; line-height:1.49 }
 .accent { display:inline-block; position:relative; color:var(--accent); transition:color .35s }
@@ -74,7 +74,7 @@ h1 { margin:.19em 0 0 -.046em; font-weight:860; font-size:clamp(4.5rem,min(8.65v
 .picker img { width:63%; position:absolute; left:19%; bottom:10%; transform:rotate(9deg); transition:transform .28s; filter:drop-shadow(1px 5px 3px #4424152b) }
 .picker button[aria-pressed=true] img { transform:translateY(-5%) rotate(-9deg) }
 .scene { width:min(111%,86vh); width:min(111%,max(68%,88svh)); grid-area:1/2/4/3; justify-self:center; position:relative; aspect-ratio:1; margin:0; left:3.5%; touch-action:pan-y; user-select:none; -webkit-user-select:none }
-.scene::before { content:""; position:absolute; inset:-2%; border-radius:50%; background:radial-gradient(closest-side,var(--glow),transparent); transform:scale(1.23); z-index:-1; pointer-events:none }
+.scene::before { content:""; position:absolute; inset:0; border-radius:50%; background:var(--glow); box-shadow:0 0 3.2rem 1rem var(--glow); opacity:.52; z-index:-1; pointer-events:none }
 .shape { position:absolute; inset:6.8% 5.2% 5% 7%; border-radius:50%; background:linear-gradient(145deg,var(--edge),var(--blob) 72%); transition:background .35s }
 .flourish { position:absolute; inset:0; width:100%; fill:none; stroke:#fff; stroke-linecap:round }
 .orbit { stroke-width:2; opacity:.87 }
@@ -144,9 +144,9 @@ body:has(dialog[open]) { overflow:hidden }
   .headline,.copy,.picker { align-self:center; width:100% }
   .eyebrow { font-size:.7rem; justify-content:center; gap:.45rem; letter-spacing:.14em }
   .eyebrow .icon { width:1.28rem; height:1.28rem }
-  h1 { margin:.26em 0 0; font-size:min(12vw,4.5rem); line-height:1.13; white-space:nowrap; letter-spacing:-.063em }
+  h1 { margin:.26em 0 0; font-size:min(11.9vw,4.5rem); line-height:1.13; white-space:nowrap; letter-spacing:-.035em }
   #line1 { display:inline }
-  [data-flavour="caramel"] h1 { font-size:min(8.1vw,3.03rem); line-height:1.674 }
+  [data-flavour="caramel"] h1 { font-size:min(7.87vw,2.98rem); line-height:1.71 }
   [data-flavour="caramel"] #line1 { line-height:inherit; font-size:inherit }
   .stroke { bottom:-.045em }
   [data-flavour="caramel"] .stroke { bottom:.22em }
