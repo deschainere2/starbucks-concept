@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f6f9f4">
+  <title>Ягодная матча — Starbucks · Летняя коллекция</title>
+  <meta name="description" content="Три холодных напитка Starbucks. Выберите любимый вкус, узнайте состав и сохраните его на устройстве. Неофициальный дизайн-концепт.">
+  <link rel="icon" href="assets/siren.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/Onest.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/matcha.webp" as="image">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body data-flavour="matcha">
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="heart" viewBox="0 0 24 24"><path d="M20.2 5.2a5.5 5.5 0 0 0-7.8 0l-.4.5-.5-.5a5.5 5.5 0 0 0-7.8 7.9L12 21l8.2-7.9a5.6 5.6 0 0 0 0-7.9Z"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5.4-8 12-8 12S4 15.4 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+    <symbol id="x" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="sun" viewBox="0 0 32 32"><circle cx="16" cy="16" r="7"/><path d="M16 1v4m0 22v4M1 16h4m22 0h4M8 8 5 5m19 19 3 3m0-22-3 3M5 27l3-3"/></symbol>
+    <symbol id="menu" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"/></symbol>
+  </svg>
+  <header class="top wrap">
+    <a class="brand" href="#drinks" aria-label="Starbucks, к напиткам"><img src="assets/siren.svg" alt="" width="55" height="55">Starbucks</a>
+    <nav aria-label="Главное меню">
+      <a href="#drinks" aria-current="page">Напитки</a>
+      <button data-panel="about">О коллекции</button>
+      <button data-panel="saved">Избранное<span class="count" hidden>0</span></button>
+    </nav>
+    <a class="locate" href="https://www.starbucks.com/store-locator" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#pin"/></svg><span>Найти кофейню</span></a>
+    <button class="mobile-menu circle" data-panel="menu" aria-label="Открыть меню"><svg class="icon"><use href="#menu"/></svg></button>
+  </header>
+  <main class="wrap hero" id="drinks">
+    <div class="headline">
+      <div class="eyebrow"><svg class="icon"><use href="#sun"/></svg>Летняя коллекция</div>
+      <h1 aria-live="polite" aria-atomic="true"><span id="line1">Ягодная</span> <span class="accent"><span id="line2">матча</span><svg class="stroke" viewBox="0 0 285 23" preserveAspectRatio="none" aria-hidden="true"><path d="M2 19C71 3 183-7 280 9Q288 11 281 15C191 8 85 12 4 23Q-1 24 2 19Z"/></svg></span></h1>
+    </div>
+    <figure class="scene" aria-label="Ягодная матча со льдом">
+      <div class="shape"></div>
+      <svg class="flourish" viewBox="0 0 600 600" aria-hidden="true">
+        <path class="orbit" d="M95 403C-52 443 42 309 182 229 372 120 577 78 568 148 556 241 282 373 95 403Z"/>
+        <g class="rays"><path d="m131 143-24-21m47 2-7-32m-32 73-36-5"/><path d="m440 455 16 19m6-36 29 10"/></g>
+        <path class="star" d="M480 276c4 25 6 26 26 30-20 4-23 6-26 30-4-24-6-27-26-30 20-4 22-6 26-30Z"/>
+        <path class="star" d="M512 265c2 13 4 15 15 17-11 2-13 3-15 17-2-14-4-15-15-17 11-2 13-4 15-17Z"/>
+      </svg>
+      <img class="garnish g1" src="assets/leaf.webp" alt="" draggable="false">
+      <img class="garnish g2" src="assets/raspberry.webp" alt="" draggable="false">
+      <img class="garnish g3" src="assets/ice.webp" alt="" draggable="false">
+      <div class="cup-shadow"></div>
+      <img class="drink" src="assets/matcha.webp" alt="Холодная матча с клубничным пюре и малиновой пенкой" fetchpriority="high" draggable="false">
+      <img class="garnish g4" src="assets/berry.webp" alt="" draggable="false">
+      <img class="garnish g5" src="assets/leaf.webp" alt="" draggable="false">
+    </figure>
+    <div class="copy">
+      <p class="description">Матча со льдом, клубничное пюре и&nbsp;воздушная малиновая пенка.</p>
+      <div class="actions">
+        <button class="primary" data-panel="details">О напитке</button>
+        <button class="save circle" id="save" aria-label="Добавить в избранное" aria-pressed="false"><svg class="icon"><use href="#heart"/></svg></button>
+      </div>
+    </div>
+    <div class="picker" role="group" aria-label="Выбрать напиток">
+      <button data-index="0" aria-label="Ягодная матча" aria-pressed="true" title="Ягодная матча"><img src="assets/matcha.webp" alt="" draggable="false"></button>
+      <button data-index="1" aria-label="Карамельный макиато" aria-pressed="false" title="Карамельный макиато"><img src="assets/caramel.webp" alt="" draggable="false"></button>
+      <button data-index="2" aria-label="Манго и питайя" aria-pressed="false" title="Манго и питайя"><img src="assets/mango.webp" alt="" draggable="false"></button>
+    </div>
+  </main>
+  <footer class="wrap"><small>Неофициальный дизайн-концепт Starbucks</small><button data-panel="about">О проекте</button></footer>
+  <dialog aria-labelledby="modal-heading">
+    <div class="modal">
+      <button id="close" class="circle" aria-label="Закрыть"><svg class="icon"><use href="#x"/></svg></button>
+      <div id="panel"></div>
+    </div>
+  </dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
